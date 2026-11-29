@@ -1,11 +1,13 @@
-### Hi, I'm Darren 👋
+### Hi, I'm Darren
 
-Robotics Engineering student at **UC Santa Cruz** (B.S. expected 2028).
+I study Robotics Engineering at UC Santa Cruz (B.S. expected 2028). Right now I'm an undergraduate researcher in Prof. Tae Myung Huh's lab, working out why simulated robot grippers produce unrealistic contact forces, using NVIDIA Isaac Lab.
 
-**Currently:** Undergraduate researcher in Prof. Tae Myung Huh's lab, simulating contact forces in robotic gear insertion with NVIDIA Isaac Lab.
+Outside the lab I build combat robots with the UCSC Combat Robotics Club. I've also done course projects in embedded C on an STM32 and digital logic in Verilog on an FPGA.
 
-**I work on:** robot manipulation & physics simulation · embedded C (STM32) · FPGA design (Verilog) · combat robotics (UCSC Combat Robotics Club)
+Pinned below:
+- [franka-gear-insertion-sim](https://github.com/dwang-robotics/franka-gear-insertion-sim): the gear-insertion force study from my research
+- [combat-robot-cad](https://github.com/dwang-robotics/combat-robot-cad): the club's 3 lb hammersaw, with CAD renders and competition photos
 
-**Tools:** Python · C/C++ · MATLAB · Verilog · Isaac Lab · Onshape · Vivado
+Tools: Python, C, MATLAB, Verilog, Isaac Lab, Onshape, Vivado. Learning C++ and ROS 2.
 
-📫 [LinkedIn](https://www.linkedin.com/in/darren-wang-007583334)
+[LinkedIn](https://www.linkedin.com/in/darren-wang-007583334)
