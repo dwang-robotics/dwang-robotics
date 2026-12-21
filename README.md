@@ -1,6 +1,6 @@
 ### Hi, I'm Darren
 
-I study Robotics Engineering at UC Santa Cruz (B.S. expected 2028). Right now I'm an undergraduate researcher in Prof. Tae Myung Huh's lab, working out why simulated robot grippers produce unrealistic contact forces, using NVIDIA Isaac Lab.
+I study Robotics Engineering at UC Santa Cruz (B.S. expected 2028). Right now I'm an undergraduate researcher in a research group at UC Santa Cruz, working out why simulated robot grippers produce unrealistic contact forces, using NVIDIA Isaac Lab.
 
 Outside the lab I build combat robots with the UCSC Combat Robotics Club. I've also done course projects in embedded C on an STM32 and digital logic in Verilog on an FPGA.
 
